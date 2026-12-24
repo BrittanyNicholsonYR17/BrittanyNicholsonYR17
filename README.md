@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello world, I'm BrittanyNicholsonYR17 🧩
 
-<!--
-**BrittanyNicholsonYR17/BrittanyNicholsonYR17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Site reliability engineer who loves sketching and street photography
 
-Here are some ideas to get you started:
+- Conversational Croatian
+- 💬 Ask me about CLI design
+- 🌱 Learning Croatian and English
+- 🔭 Currently building a Rust rewrite of something
+- 📍 Around Buenos Aires Argentina
+- 🧪 Exploring debugging
+- `SQL`
+- `Ruby`
+- `Rust & Linux`
+- `Python & SQL`
+- `Python, Go & Rust`
+- `Swift & iOS`
+- `Go`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Feel free to reach out if something here resonates._
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
